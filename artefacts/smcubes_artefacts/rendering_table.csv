@@ -1,0 +1,2 @@
+MAINTENANCE_AGENCY_ID,TABLE_ID,NAME,CODE,DESCRIPTION,HAS_OPEN_COLUMNS,HAS_OPEN_ROWS,HAS_OPEN_SHEETS,VALID_FROM,VALID_TO
+FREEBIRD,F_41.01,Fair value hierarchy: financial instruments at amortised cost,F_41.01,Fair value hierarchy: financial instruments at amortised cost,False,False,False,2026-03-01,9999-12-31
